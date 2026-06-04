@@ -1,5 +1,5 @@
 #pragma once
-
+#include "loginForm.h"
 namespace Proyecto1w {
 
 	using namespace System;
@@ -159,6 +159,9 @@ namespace Proyecto1w {
 	private: System::Void label2_Click(System::Object^ sender, System::EventArgs^ e) {
 	}
 	private: System::Void button1_Click(System::Object^ sender, System::EventArgs^ e) {
+		loginForm^ f = gcnew loginForm();
+		f->Show();
+		this->Hide();
 	}
 };
 }

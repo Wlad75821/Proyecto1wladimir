@@ -131,9 +131,12 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="catalogoForm.cpp" />
+    <ClCompile Include="clienteForm.cpp" />
     <ClCompile Include="cobrarForm.cpp" />
     <ClCompile Include="facturaForm.cpp" />
+    <ClCompile Include="inspectorForm.cpp" />
     <ClCompile Include="loginForm.cpp" />
+    <ClCompile Include="Main.cpp" />
     <ClCompile Include="mainForm.cpp" />
     <ClCompile Include="opcionesForm.cpp" />
   </ItemGroup>
@@ -141,10 +144,19 @@
     <ClInclude Include="catalogoForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="clienteForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="cobrarForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="DatosMedicinas.h" />
+    <ClInclude Include="DatosPacientes.h" />
+    <ClInclude Include="DatosVentas.h" />
     <ClInclude Include="facturaForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="inspectorForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
     <ClInclude Include="loginForm.h">
@@ -161,11 +173,17 @@
     <EmbeddedResource Include="catalogoForm.resx">
       <DependentUpon>catalogoForm.h</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="clienteForm.resx">
+      <DependentUpon>clienteForm.h</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="cobrarForm.resx">
       <DependentUpon>cobrarForm.h</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="facturaForm.resx">
       <DependentUpon>facturaForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="inspectorForm.resx">
+      <DependentUpon>inspectorForm.h</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="loginForm.resx">
       <DependentUpon>loginForm.h</DependentUpon>
